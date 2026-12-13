@@ -1,0 +1,13 @@
+---
+name: dotnet-unit-test
+description: Standards for writing xUnit unit tests in this repository. Use whenever asked to create or update tests.
+---
+
+# .NET Unit Testing Skill
+
+When generating unit tests in `EmployeeManagement.Tests`:
+1. Use **xUnit** (`[Fact]`, `[Theory]`).
+2. Follow the **Arrange-Act-Assert (AAA)** pattern with explicit comments (`// Arrange`, `// Act`, `// Assert`).
+3. Name test methods using: `MethodName_StateUnderTest_ExpectedBehavior` (e.g., `CreateEmployee_DuplicateCode_ThrowsConflictException`).
+4. Use EF Core In-Memory database with a unique `Guid.NewGuid().ToString()` database name per test to ensure test isolation.
+5. Verify both happy paths and edge cases (invalid age, negative salary, duplicate employee code, not found).

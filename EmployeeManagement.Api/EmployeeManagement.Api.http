@@ -1,0 +1,26 @@
+@EmployeeManagement.Api_HostAddress = http://localhost:5174
+
+GET {{EmployeeManagement.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{EmployeeManagement.Api_HostAddress}}/api/employees
+Accept: application/json
+
+###
+
+GET {{EmployeeManagement.Api_HostAddress}}/api/employees/EMP001
+Accept: application/json
+
+###
+
+POST {{EmployeeManagement.Api_HostAddress}}/api/employees
+Content-Type: application/json
+
+{
+  "code": "EMP001",
+  "name": "Asha",
+  "salary": 50000,
+  "age": 30
+}
